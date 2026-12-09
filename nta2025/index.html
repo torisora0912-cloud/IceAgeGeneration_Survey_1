@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>国税庁 民間給与実態統計（令和7年分）の集計と計算根拠</title>
+<title>国税庁 民間給与実態統計（令和7年分）・労働力調査（2025年平均）の集計と計算根拠</title>
 <style>
 body{font-family:system-ui,-apple-system,"Hiragino Sans","Yu Gothic",sans-serif;line-height:1.75;max-width:920px;margin:0 auto;padding:16px;color:#222}
 h1{font-size:1.4rem}h2{font-size:1.15rem;border-bottom:1px solid #ddd;padding-bottom:4px;margin-top:2rem}
@@ -10,7 +10,7 @@ thead th{background:#f3f3f3;text-align:center}tbody th{text-align:left;backgroun
 .tot td,.tot th{background:#f3f3f3;font-weight:600}.key td{font-size:1.05rem}
 .note{font-size:.9rem;color:#444}a{color:#0b5cad}
 </style></head><body>
-<h1>国税庁 民間給与実態統計（令和7年分）の集計と計算根拠</h1>
+<h1>国税庁 民間給与実態統計（令和7年分）・労働力調査（2025年平均）の集計と計算根拠</h1>
 <p>note記事「氷河期世代と就業者負担軽減支援金 ─ 年収480万円の線が分けるもの」で使った数字の、元データと計算の根拠です。</p>
 
 <h2>主な数値</h2>
@@ -51,6 +51,33 @@ thead th{background:#f3f3f3;text-align:center}tbody th{text-align:left;backgroun
 <tr><th scope="row">合計</th><td>51,630,594</td><td>596.7</td><td>341.8</td><td>486.6</td></tr>
 </tbody></table></div>
 
+<h2>労働力調査2025：35〜54歳の内訳</h2>
+<p class="note">総務省統計局「労働力調査（基本集計）2025年平均」長期時系列表3、男女計。単位は万人。35〜54歳は、政府の氷河期世代の定義（2025年時点で概ね39〜54歳。著者の計算）より少し広い年齢帯です。</p>
+<div class="w"><table><thead><tr><th>年齢階級</th><th>15歳以上人口</th><th>完全失業者</th><th>非労働力人口</th></tr></thead><tbody>
+<tr><th scope="row">35〜39歳</th><td>675</td><td>14</td><td>72</td></tr>
+<tr><th scope="row">40〜44歳</th><td>751</td><td>15</td><td>74</td></tr>
+<tr><th scope="row">45〜49歳</th><td>850</td><td>14</td><td>82</td></tr>
+<tr><th scope="row">50〜54歳</th><td>979</td><td>18</td><td>108</td></tr>
+<tr class="tot"><th scope="row">35〜54歳 合計</th><td>3,255</td><td>61</td><td>336</td></tr>
+</tbody></table></div>
+<div class="w"><table><thead><tr><th>年齢階級（10歳）</th><th>役員を除く雇用者</th><th>正規</th><th>非正規</th></tr></thead><tbody>
+<tr><th scope="row">35〜44歳</th><td>1,123</td><td>834</td><td>289</td></tr>
+<tr><th scope="row">45〜54歳</th><td>1,393</td><td>980</td><td>413</td></tr>
+<tr class="tot"><th scope="row">35〜54歳 合計</th><td>2,516</td><td>1,814</td><td>702</td></tr>
+</tbody></table></div>
+<p class="note">自営業主・役員・その他は、人口3,255万人から正規1,814万人、非正規702万人、完全失業者61万人、非労働力人口336万人を引いた342万人で、著者の計算値です。正規・非正規は10歳階級の表しかありません。万人単位の端数で合計が合わないことがあります。</p>
+
+<h2>受給者の試算（受給率は著者の仮定）</h2>
+<p class="note">受給率は統計値ではなく、著者の判断値です。自営業主・役員は試算に含めていません。受給者数は政令で決まる要件で変わります。</p>
+<div class="w"><table><thead><tr><th></th><th>低位</th><th>中位</th><th>高位</th></tr></thead><tbody>
+<tr><th scope="row">非正規の受給率（仮定）</th><td>80%</td><td>88%</td><td>95%</td></tr>
+<tr><th scope="row">正規の受給率（仮定）</th><td>40%</td><td>48%</td><td>55%</td></tr>
+<tr><th scope="row">受給者数（万人）</th><td>1,287</td><td>1,488</td><td>1,665</td></tr>
+<tr><th scope="row">雇用者2,516万人に占める割合</th><td>51.2%</td><td>59.2%</td><td>66.2%</td></tr>
+<tr><th scope="row">3,400万人に占める割合</th><td>37.9%</td><td>43.8%</td><td>49.0%</td></tr>
+</tbody></table></div>
+<p class="note">計算：非正規702万人×非正規の受給率＋正規1,814万人×正規の受給率。中位は 702×88%＋1,814×48%≒1,488万人。xlsxの「試算」シートでは受給率を変更して再計算できます。</p>
+
 <h2>計算の根拠</h2>
 <ul>
 <li>構成比 ＝ その階級の「計」÷ 合計の「計」。例：400万円超〜500万円以下 6,942,083 ÷ 34,224,958 ＝ 20.3%</li>
@@ -62,7 +89,7 @@ thead th{background:#f3f3f3;text-align:center}tbody th{text-align:left;backgroun
 <h2>注意</h2>
 <ul class="note">
 <li>階級は100万円刻みのため、480万円ちょうどで切った割合は出せません（480万円は「400万円超〜500万円以下」に入ります）。</li>
-<li>記事中の受給率（非正規80/88/95%、正規40/48/55%）は著者の仮定で、このページのデータには含みません。</li>
+<li>国税庁の第6表・第10表のデータには、受給率の仮定は含みません。試算の受給率は労調データへの著者の仮定です。</li>
 <li>階級別人数の合計は、公表値と最大2人の差があります。表の合計行は公表値です。</li>
 </ul>
 
@@ -70,7 +97,8 @@ thead th{background:#f3f3f3;text-align:center}tbody th{text-align:left;backgroun
 <ul>
 <li>国税庁「令和7年分 民間給与実態統計調査」第6表：<a href="https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/excel/2025_06.xlsx">Excel</a></li>
 <li>同 第10表：<a href="https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/excel/2025_10.xlsx">Excel</a></li>
-<li>このページのデータ：<a href="2025_nta_salary_tables.xlsx">xlsx</a>／<a href="nta2025_table6_regular_by_income.csv">第6表CSV</a>／<a href="nta2025_table10_average_salary_35_54.csv">第10表CSV</a></li>
+<li>総務省統計局「労働力調査（基本集計）2025年平均」長期時系列表3（e-Stat）：（1）人口、（4）完全失業者、（5）非労働力人口、（11）雇用形態別雇用者数</li>
+<li>このページのデータ：<a href="2025_nta_salary_tables.xlsx">xlsx</a>／<a href="nta2025_table6_regular_by_income.csv">第6表CSV</a>／<a href="nta2025_table10_average_salary_35_54.csv">第10表CSV</a>／<a href="lfs2025_age35_54.csv">労調2025CSV</a></li>
 </ul>
-<p class="note">最終更新：2026年12月8日</p>
+<p class="note">最終更新：2026年12月9日</p>
 </body></html>
